@@ -23,7 +23,7 @@ python Tools/project_package_catalogs.py --installer-root ../Package-Installer -
 python Tools/project_package_catalogs.py --installer-root ../Package-Installer --bootstrap-root ../Bootstrap --check
 ```
 
-Write mode is the default. It writes the full canonical catalog to Package Installer and writes only the dependency-first closure needed to install `com.deucarian.package-installer` to Bootstrap. That Bootstrap catalog contains Editor, Logging, and Package Installer and deliberately omits mutable `stableVersion` and `developmentVersion` claims. `--check` compares parsed JSON semantically and exits non-zero when either consumer catalog has drifted.
+Write mode is the default. It writes the full canonical catalog to Package Installer and writes the dependency-first setup closure plus review entries to Bootstrap. Setup installs only Editor, Logging and Package Installer. The Bootstrap projection deliberately omits mutable `stableVersion` and `developmentVersion` claims. `--check` compares parsed JSON semantically and exits non-zero when either consumer catalog has drifted.
 
 Each consumer can pass only its own root. Consumer CI can use the reusable check without checking out or depending on the other consumer repository:
 

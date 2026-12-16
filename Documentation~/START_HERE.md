@@ -11,29 +11,17 @@ This guide is the short path for developers and designers deciding which Deucari
 
 ## Install Paths
 
-Use either Unity Package Manager Git URLs directly or install `com.deucarian.package-installer` first:
+1. In Unity Package Manager, choose **Install package from Git URL**. Enter `https://github.com/Deucarian/Bootstrap.git#main` for Stable or `https://github.com/Deucarian/Bootstrap.git#develop` for Development.
+2. Open **Tools > Deucarian > Set Up or Repair...**. Choose the matching channel, review Editor, Logging and Package Installer, then confirm setup.
+3. After compilation, open **Tools > Deucarian > Package Installer...**. Choose the package, review its dependencies and install. For templates, import the sample from Package Manager.
 
-```json
-"com.deucarian.package-installer": "https://github.com/Deucarian/Package-Installer.git#main"
-```
-
-Development installer:
-
-```json
-"com.deucarian.package-installer": "https://github.com/Deucarian/Package-Installer.git#develop"
-```
-
-Open the installer from Unity:
-
-```text
-Tools > Deucarian > Package Installer
-```
+Use direct package Git URLs only when the project already supplies all required dependencies.
 
 ## Package Map By Use Case
 
 | Use case | Start with | Add when needed |
 | --- | --- | --- |
-| First-time setup | Package Installer | Editor, Logging |
+| First-time setup | Bootstrap | Editor, Logging and Package Installer via setup |
 | API and networking | API | Session API Integration, Object Loading API Integration |
 | Authenticated sessions | Session | API, Session API Integration, Viewer Authentication for viewer applications |
 | Object and scene loading | Object Loading | API, Object Loading API Integration |
