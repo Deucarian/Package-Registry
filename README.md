@@ -1,8 +1,8 @@
-# Deucarian Package Registry
+# KernKits Package Registry
 
 ## Overview
 
-This repository contains the package registry for the Deucarian Package Installer.
+This repository contains the package registry for KernKit Package Installer.
 
 The installer reads `packages.json` from the public raw GitHub URL:
 
@@ -46,11 +46,11 @@ Package Registry is the source of truth for `stableUrl` and `developmentUrl`. Pa
 ## Architecture / Contributor Notes
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) is the single canonical architecture
-  standard inherited by every cataloged Deucarian package through shared
+  standard inherited by every cataloged KernKit package through shared
   validation; the package-agent template links here instead of maintaining
   local copies.
 - [AOT_SAFETY.md](AOT_SAFETY.md) defines the runtime-reflection, AOT evidence,
-  generated linker, and production stripping contract. Deucarian-owned player
+  generated linker, and production stripping contract. KernKits player
   code is generated, explicitly composed, exactly declared, or rejected.
 - [ARCHITECTURE_COMPLIANCE.md](ARCHITECTURE_COMPLIANCE.md) is the generated
   organization-wide evidence report for canonical references, shared CI,
@@ -88,7 +88,7 @@ Package Registry is the source of truth for `stableUrl` and `developmentUrl`. Pa
 - `recommendedWith`: Genuine non-structural recommendations. Reverse Integration and Suite relationships are derived and must not be stored.
 
 The `id` value must exactly match the target package's `package.json` `name` value. The Package Installer uses that exact ID for installed-package detection.
-Packages that declare another Deucarian package in their Unity `package.json` dependencies should also list that package here so dependency-first installation works from the installer.
+Packages that declare another KernKit package in their Unity `package.json` dependencies should also list that package here so dependency-first installation works from the installer.
 Integration packages declare every owner package in `integrationTargets` and as a direct dependency. Suite dependencies exactly match `suiteMembers`.
 
 ## Capability ownership
