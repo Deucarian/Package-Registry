@@ -66,7 +66,7 @@ updated revision through Installer as a separate deliberate consumer change.
 ## Disposable source-switching fixtures
 
 Installer implementation, review and validation hosts continue to consume
-Installer, Editor and other supporting Deucarian packages through canonical Git
+Installer, Editor and other supporting KernKits through canonical Git
 URLs. Unmerged implementation must first be pushed to a feature branch and the
 host pinned to the exact candidate commit.
 
